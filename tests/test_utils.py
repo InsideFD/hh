@@ -1,7 +1,11 @@
 import pytest
 
-from src.utils import (filter_vacancies, get_top_vacancies,
-                       get_vacancies_by_salary, sort_vacancies)
+from src.utils import (
+    filter_vacancies,
+    get_top_vacancies,
+    get_vacancies_by_salary,
+    sort_vacancies,
+)
 from src.vacancy import Vacancy
 
 

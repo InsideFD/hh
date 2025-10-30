@@ -1,7 +1,5 @@
 import pytest
 
-from src.vacancy import Vacancy
-
 
 @pytest.fixture
 def sample_vacancy_data():
